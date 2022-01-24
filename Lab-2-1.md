@@ -1,0 +1,5 @@
+I have used Packet Tracer many many years ago so it was good for me to come back to it and get a refresher on it. I had forgotten a lot about setting things up with going into each computer/port and the like, but the interface is familiar.
+
+Deploying network stations and switches still seems easy, somewhat self explanatory. Click on the network devices button on the bottom left, while hovering over a device it will tell you what it is called. Next just click and drag onto the page. Connect your computers to the switches the same way, just hover over your desired cable on the bottom left, then click on a PC and connect it to the switch. 
+
+Once you have a PC on your page, left click on a computer you are going to use and an interface pops up which has a Desktop tab, click that and many options show up with the command prompt is an option. Click once the prompt pops up and from there you can instantly type in commands. 
