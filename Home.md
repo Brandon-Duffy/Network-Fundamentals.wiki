@@ -1,6 +1,7 @@
 # Brandon's Tech Journal
 ## Course Journal
 * [[NET-150-03]]
+* [[Lab 2-1]]
 
 ***
 
