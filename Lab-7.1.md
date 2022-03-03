@@ -1,0 +1,1 @@
+I found this lab to be difficult in the sense that it was hard to 
