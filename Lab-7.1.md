@@ -1,3 +1,7 @@
-I found this lab to be difficult in the sense that it was hard to keep track of subnet masks and ip addresses for the multitude of networks. 
+I found this lab to be difficult in the sense that it was hard to keep track of subnet masks and IP addresses for the multitude of networks. 
 
-During the lab last night, i could not for the life of me get my computers on the left router to ping the computers on the right router. 
+During the lab last night, i could not for the life of me get my computers on the left router to ping the computers on the right router. Everything had worked on their own networks, it just would not pass from one router to the other, failing every time. I had tried to tracert from one computer on one network to the other, but was receiving 0ms connection, then *, 0ms, * and so on, so i didn't know what the problem was at the time. 
+
+I asked a friend in a higher level class for some insight and he had gone through it with me to try and understand what was wrong. We had come to the conclusion that all my gateways and IPs were correct and everything was linked together correctly, but i needed to figure out how to use RIP/Static on each router to enable them to pass through each other. 
+
+I had tried RIP first, but was only able to add one IP, and was stumped from there. I attempted to look up YouTube videos, but couldnt find exactly what i was looking for. Eventually, in class it was found out we had to use the Static option, and input the specific Network IP for each subnet for their respective router. In the end i got it to work, but it was quite frustrating. 
